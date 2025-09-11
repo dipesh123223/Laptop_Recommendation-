@@ -1,0 +1,51 @@
+Brand,LaptopName,RAM,Storage,Processor,Price,ScreenLength,Category
+Dell,Inspiron 15,8GB,512GB SSD,i5,60000,15.6,Work
+HP,Pavilion 14,8GB,256GB SSD,i5,54000,14,Work
+Dell,XPS 17,32GB,2TB SSD,i9,170000,17.3,Gaming
+Lenovo,ThinkPad X1,16GB,512GB SSD,i7,88000,15.6,Premium
+Apple,MacBook Air M1,8GB,256GB SSD,M1,95000,13.3,Premium
+Asus,VivoBook 15,4GB,500GB HDD,i3,32000,15.6,Basic
+Acer,Aspire 7,8GB,1TB HDD,i5,60000,15.6,Work
+MSI,GF65 Thin,16GB,1TB SSD,i7,120000,17.3,Gaming
+Samsung,Galaxy Book Go,4GB,128GB SSD,i3,35000,13.3,Basic
+Microsoft,Surface Laptop 4,8GB,512GB SSD,i5,70000,13.5,Work
+LG,Gram 16,16GB,1TB SSD,i7,90000,15.6,Premium
+Razer,Blade 17,32GB,2TB SSD,i9,185000,17.3,Gaming
+Apple,MacBook Pro M2,16GB,1TB SSD,M2,135000,13.3,Premium
+HP,HP 15s,4GB,500GB HDD,i3,31000,15.6,Basic
+Dell,Inspiron 14,8GB,512GB SSD,i5,62000,15.6,Work
+Lenovo,Legion 7,32GB,2TB SSD,i9,160000,17.3,Gaming
+Asus,ROG Zephyrus,16GB,512GB SSD,i7,85000,15.6,Premium
+Acer,Swift 3,8GB,256GB SSD,i5,57000,14,Work
+MSI,Modern 15,8GB,512GB SSD,i5,65000,15.6,Work
+Samsung,Galaxy Book Pro,16GB,1TB SSD,i7,95000,15.6,Premium
+Microsoft,Surface Book 3,32GB,2TB SSD,i9,180000,17.3,Gaming
+Google,Pixelbook Go,8GB,128GB SSD,i5,48000,13.3,Basic
+Huawei,MateBook D14,16GB,512GB SSD,i7,78000,14,Work
+Toshiba,Satellite Pro,4GB,500GB HDD,i3,34000,15.6,Basic
+Alienware,m17 R4,32GB,2TB SSD,i9,180000,17.3,Gaming
+Vaio,SX14,8GB,256GB SSD,i5,52000,14,Work
+Fujitsu,Lifebook U,16GB,1TB SSD,i7,87000,15.6,Premium
+Panasonic,Toughbook,8GB,512GB SSD,i5,60000,12.5,Basic
+Xiaomi,Mi Notebook Pro,16GB,1TB SSD,i7,85000,15.6,Work
+Chuwi,HiBook,8GB,256GB SSD,i3,39000,14,Basic
+Realme,Book Slim,8GB,512GB SSD,i5,57000,15.6,Work
+Dell,Inspiron 13,8GB,512GB SSD,i5,60000,15.6,Work
+HP,Omen 17,16GB,1TB SSD,i7,85000,17.3,Gaming
+Lenovo,IdeaPad 3,8GB,256GB SSD,i3,40000,14,Basic
+Apple,MacBook Pro M1,16GB,512GB SSD,M1,120000,13.3,Premium
+Asus,ZenBook 14,8GB,1TB HDD,i5,55000,15.6,Work
+Acer,Extensa 15,4GB,500GB HDD,i3,35000,15.6,Basic
+MSI,Stealth 15M,32GB,1TB SSD,i9,150000,17.3,Gaming
+Dell,Vostro 15,16GB,1TB SSD,i7,90000,15.6,Premium
+HP,Envy 14,8GB,512GB SSD,i5,65000,14,Work
+Samsung,Galaxy Book Flex,8GB,512GB SSD,i5,62000,15.6,Work
+Microsoft,Surface Pro 7,16GB,1TB SSD,i7,110000,13.5,Premium
+LG,Gram 14,8GB,256GB SSD,i5,58000,14,Work
+Razer,Blade 15,32GB,1TB SSD,i9,160000,17.3,Gaming
+Apple,MacBook Air M2,8GB,256GB SSD,M2,95000,13.3,Premium
+HP,Spectre x360,32GB,2TB SSD,i9,155000,17.3,Gaming
+Dell,Latitude 14,4GB,500GB HDD,i3,32000,15.6,Basic
+Acer,Nitro 5,16GB,512GB SSD,i7,80000,15.6,Work
+Lenovo,Yoga Slim 7,16GB,1TB SSD,i7,92000,15.6,Premium
+Asus,ROG Strix,32GB,2TB SSD,i9,158000,17.3,Gaming
